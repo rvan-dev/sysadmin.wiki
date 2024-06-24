@@ -51,7 +51,7 @@ Cancel search | Ctrl+g |  
 ## VIM  
 There are to modis in VIM 1 is the insert mode and the other is the command mode
 By pressing "i" you change into insert mode, here you can edit like with every other text editor like nano for example.  
-By pressing ESC you get out of insert mode and get back into command mode, here you can run all the commands available in vim, i have put together some of the most important ones down below  
+By pressing ESC you get out of insert mode and get back into command mode, here you can run all the commands available in vim, I have put together some of the most important ones down below  
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:dt="uuid:C2F41010-65B3-11d1-A29F-00AA00C14882"
 xmlns="http://www.w3.org/TR/REC-html40">
